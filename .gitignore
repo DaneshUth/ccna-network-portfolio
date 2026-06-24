@@ -1,0 +1,13 @@
+# Packet Tracer autosave files
+*.bak
+*.pkt.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+*.swp
+*~
